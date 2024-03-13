@@ -19,6 +19,8 @@
 
 [The Politics of Scrutiny in Human Rights Monitoring: Evidence from Structural Topic Models of US State Department Human Rights Reports](https://www.cambridge.org/core/journals/political-science-research-and-methods/article/abs/politics-of-scrutiny-in-human-rights-monitoring-evidence-from-structural-topic-models-of-us-state-department-human-rights-reports/D8B62D46D081CD30CEC962486786683C)
 
+[Extracting Primary Emotions and Topics from the Al-Hayat Media Centre Magazine Publications, Using Topic Modelling and Lexicon-Based Approaches](https://journals.sagepub.com/doi/abs/10.1177/08944393211061272)
+
 
 
 
