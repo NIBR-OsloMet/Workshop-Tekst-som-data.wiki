@@ -1,4 +1,4 @@
-# References
+# Referanser
 
 [Probabilistic Topic Models](https://www.cs.columbia.edu/~blei/papers/Blei2012.pdf) - David M. Blei
 
