@@ -10,6 +10,8 @@
 
 [textrecipes: R package for preprocessing text data](https://textrecipes.tidymodels.org/reference/index.html) - Emil Hvitfeldt
 
+[A PRactical Guide to Support Vector Classification](https://www.csie.ntu.edu.tw/~cjlin/papers/guide/guide.pdf) - Chih-Wei Hsu, Chih-Chung Chang, and Chih-Jen Lin
+
 # Tutorials
 
 [Topic Modelling med LDA](https://ladal.edu.au/topicmodels.html) - Martin Schweinberger
