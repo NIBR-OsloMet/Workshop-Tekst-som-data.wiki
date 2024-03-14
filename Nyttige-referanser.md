@@ -6,6 +6,9 @@
 
 [topicmodels: An R Package for Fitting Topic Models](https://cran.r-project.org/web/packages/topicmodels/vignettes/topicmodels.pdf) - Bettina Grün and Kurt Hornik
 
+[Supervised Machine Learning for Text Analysis in R](https://smltar.com/) - Emil Hvitfeldt and Julia Silge
+
+[textrecipes: R package for preprocessing text data](https://textrecipes.tidymodels.org/reference/index.html) - Emil Hvitfeldt
 
 # Tutorials
 
